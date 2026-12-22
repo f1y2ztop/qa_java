@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Дефекты продукта",
+    "description": "AssertionError: фактическое поведение не совпало с ожидаемым",
+    "matchedStatuses": ["failed"]
+  },
+  {
+    "name": "Ошибки автотестов",
+    "description": "Непредвиденное исключение вне проверяемого контракта",
+    "matchedStatuses": ["broken"]
+  },
+  {
+    "name": "Пропущенные тесты",
+    "description": "Тесты, не выполненные в этом запуске",
+    "matchedStatuses": ["skipped"]
+  }
+]
